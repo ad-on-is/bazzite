@@ -25,16 +25,17 @@ done
 
 dnf5 -y install --enablerepo=terra --allowerasing \
   hyprland hyprland-uwsm hyprland-guiutils xdg-desktop-portal-hyprland \
+  matugen \
   udiskie \
   stow \
   git \
   dms \
   grim slurp \
   ghostty kitty \
-  eza fd-find ripgrep starship atuin \
-  bat eza \
+  eza fd-find ripgrep bat \
+  starship atuin zoxide \
   firefox \
-  neovim
+  neovim zed
 
 for repo in "${repos[@]}"; do
   dnf5 -y copr disable "$repo"
