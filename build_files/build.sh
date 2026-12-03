@@ -33,6 +33,7 @@ dnf5 -y install --enablerepo=terra \
   grim slurp \
   ghostty kitty \
   eza fd-find ripgrep bat \
+  playerctl brightnessctl \
   starship atuin zoxide \
   firefox \
   neovim zed
