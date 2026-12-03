@@ -23,7 +23,7 @@ for repo in "${repos[@]}"; do
   dnf5 -y copr enable "$repo"
 done
 
-dnf5 -y install --enablerepo=terra --allowerasing \
+dnf5 -y install --enablerepo=terra \
   hyprland hyprland-uwsm hyprland-guiutils xdg-desktop-portal-hyprland \
   matugen \
   udiskie \
