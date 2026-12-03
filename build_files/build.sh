@@ -30,6 +30,7 @@ dnf5 -y install --enablerepo=terra \
   stow \
   git \
   dms \
+  easyeffects gpu-screen-recorder \
   grim slurp \
   ghostty kitty \
   eza fd-find ripgrep bat \
