@@ -28,12 +28,12 @@ dnf5 -y install --enablerepo=terra \
   matugen \
   udiskie \
   stow \
-  git \
+  git delta \
   dms \
   easyeffects gpu-screen-recorder \
   grim slurp \
   ghostty kitty \
-  eza fd-find ripgrep bat \
+  eza fd-find ripgrep bat yazi \
   playerctl brightnessctl \
   starship atuin zoxide \
   firefox \
