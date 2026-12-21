@@ -23,7 +23,8 @@ for repo in "${repos[@]}"; do
   dnf5 -y copr enable "$repo"
 done
 
-dnf5 -y install --enablerepo=terra \
+dnf5 -y install \
+  --enablerepo=terra,terra-extras \
   hyprland hyprland-uwsm hyprland-guiutils xdg-desktop-portal-hyprland \
   matugen \
   udiskie \
@@ -36,7 +37,6 @@ dnf5 -y install --enablerepo=terra \
   eza fd-find ripgrep bat yazi \
   playerctl brightnessctl \
   starship atuin zoxide \
-  firefox \
   neovim zed
 
 for repo in "${repos[@]}"; do
