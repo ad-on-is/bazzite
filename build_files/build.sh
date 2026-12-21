@@ -35,7 +35,7 @@ dnf5 -y install \
   grim slurp \
   ghostty kitty \
   eza fd-find ripgrep bat yazi \
-  playerctl brightnessctl \
+  playerctl brightnessctl pavucontrol \
   starship atuin zoxide \
   neovim zed
 
